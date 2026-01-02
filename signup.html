@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+
+    <div class="container">
+        <header>
+            <h1>Create Account</h1>
+            <p>Join us and explore the future</p>
+        </header>
+
+
+        <form id="signupForm" novalidate>
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+                <div class="error-msg">Name must be at least 3 characters.</div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="name@company.com" required>
+                <div class="error-msg">Please enter a valid email address.</div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+                <div class="error-msg" id="passwordError">Password must be at least 8 chars, with 1 number & 1 special
+                    char.</div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password"
+                    required>
+                <div class="error-msg">Passwords do not match.</div>
+            </div>
+
+
+            <button type="submit" class="btn">Sign Up</button>
+        </form>
+
+
+        <div class="footer-text">
+            Already have an account? <a href="index.html">Sign In</a>
+        </div>
+    </div>
+</body>
+
+
+</html>
